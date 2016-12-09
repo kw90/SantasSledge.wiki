@@ -37,7 +37,7 @@ To explore a search space effectively and efficiently, a metaheuristic approach 
 See paper [2] for further details about the clustering of the solutions. Basically it is used to group similar solutions together (same edges) which can be used for guiding the selection of solutions for the threads. This way the intensification and diversification process can be pursued effectively. (Jin, Crainic, & Løkketangen, 2014)
 
 ## Interpretation
-
+[TBC]
 
 [[1] Snoeys, C. (2014). Comparison of Meta-heuristic Approaches for Large-scale Vehicle Routing Problems (Master thesis). GHENT UNIVERSITY.](http://lib.ugent.be/fulltxt/RUG01/002/165/037/RUG01-002165037_2014_0001_AC.pdf)
 
